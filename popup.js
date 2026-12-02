@@ -1,4 +1,4 @@
-// The Friction Layer - settings popup.
+// Friction Layer - settings popup.
 
 const DEFAULTS = { enabled: true, intensity: "standard", timerSeconds: 30 };
 

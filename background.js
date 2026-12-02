@@ -1,4 +1,4 @@
-// The Friction Layer - background service worker.
+// Friction Layer - background service worker.
 // All Anthropic API calls happen here (content scripts can't reach the API
 // directly, and the key stays out of page contexts). Log writes are also
 // funneled here so concurrent tabs don't clobber each other.
@@ -44,7 +44,7 @@ const EFFORT_SCHEMA = {
   additionalProperties: false,
 };
 
-const CLASSIFY_SYSTEM = `You are the classifier inside "The Friction Layer", a personal Chrome extension. Its user is about to send a message to an AI chat assistant. Your job is to decide whether to interrupt them with one reflective question before the message goes through.
+const CLASSIFY_SYSTEM = `You are the classifier inside "Friction Layer", a personal Chrome extension. Its user is about to send a message to an AI chat assistant. Your job is to decide whether to interrupt them with one reflective question before the message goes through.
 
 You will receive the last few visible messages of the thread (may be empty), an optional note about a friction question the user already answered recently in this thread, and the pending message.
 
@@ -74,7 +74,7 @@ Rules for the JSON you return:
 
 Style rule for any text you generate ("question", "nudge", "reason"): write in plain sentences. Never use an em dash or en dash character (— or –); use a comma, period, or "and" instead.`;
 
-const EFFORT_SYSTEM = `You are the answer judge inside "The Friction Layer", a personal Chrome extension. The user was interrupted before sending a message to an AI assistant and asked one reflective question. They typed a one-sentence answer.
+const EFFORT_SYSTEM = `You are the answer judge inside "Friction Layer", a personal Chrome extension. The user was interrupted before sending a message to an AI assistant and asked one reflective question. They typed a one-sentence answer.
 
 Judge whether the answer reads like a genuine attempt at real thought about the question. It does NOT need to be deep, well-written, or correct. A rough, honest, personal attempt counts as genuine.
 

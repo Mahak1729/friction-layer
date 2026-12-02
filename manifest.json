@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "The Friction Layer",
+  "name": "Friction Layer",
   "version": "1.0.0",
   "description": "One question before the AI answers. Personal cognitive forcing tool for chatgpt.com and claude.ai.",
   "permissions": ["storage", "unlimitedStorage"],
@@ -17,6 +17,6 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "The Friction Layer"
+    "default_title": "Friction Layer"
   }
 }

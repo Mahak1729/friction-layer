@@ -1,4 +1,4 @@
-# The Friction Layer
+# Friction Layer
 
 A personal Chrome extension, built for one user. It watches for the moment you
 ask an AI tool to do a piece of thinking that should be yours, and right then
@@ -49,7 +49,17 @@ a brief loading card. Messages under three words skip the check entirely.
 
 *The messages and answers shown in the three recordings above are fictional
 examples written for the demo. They do not describe real people, employers, or
-events.*
+events. They were also recorded before the project dropped "The" from its name,
+so the card label in them still reads "The Friction Layer".*
+
+### The pitch deck
+
+A four slide deck used as the backdrop for a live pitch: what Friction Layer
+does, the research behind the 30 second pause, and the ask.
+
+[![The title slide of the Friction Layer pitch deck](assets/pitch-deck-cover.png)](assets/Friction_Layer_Pitch.pptx)
+
+[Download the pitch deck (.pptx)](assets/Friction_Layer_Pitch.pptx)
 
 ### The log
 
@@ -209,7 +219,7 @@ messages cover every path.
 | `log.html` and `log.js` | Private log with every entry plus weekly and daily charts |
 | `eval/` | The 28 labeled cases and the runner |
 | `LIMITATIONS.md` | What the classifier, effort check, and pre-filter get wrong |
-| `assets/` | The recordings and screenshots above |
+| `assets/` | The recordings, screenshots, and pitch deck above |
 
 ## What is next
 

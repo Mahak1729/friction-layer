@@ -1,4 +1,4 @@
-// The Friction Layer - content script for chatgpt.com and claude.ai.
+// Friction Layer - content script for chatgpt.com and claude.ai.
 // Intercepts message submission, shows the friction card, releases the held
 // message when the card clears. All UI lives in a shadow root so site CSS
 // can't touch it.
@@ -437,7 +437,7 @@
     card.className = "card";
     card.setAttribute("role", "dialog");
     card.innerHTML = `
-      <div class="label">The Friction Layer</div>
+      <div class="label">Friction Layer</div>
       <hr class="rule">
       <div class="preview hidden"></div>
       <div class="loading-space">

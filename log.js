@@ -1,4 +1,4 @@
-// The Friction Layer - log page. Raw log (newest first) + weekly bar chart.
+// Friction Layer - log page. Raw log (newest first) + weekly bar chart.
 
 function categorize(e) {
   if (e.dismissed) return "dismissed";

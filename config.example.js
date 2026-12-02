@@ -1,4 +1,4 @@
-// The Friction Layer - local config.
+// Friction Layer - local config.
 //
 // PASTE YOUR ANTHROPIC API KEY between the quotes below.
 // This file lives only in this folder on your machine. It is read by the
